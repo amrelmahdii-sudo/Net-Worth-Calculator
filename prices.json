@@ -496,8 +496,8 @@
     "FWRY": 17.9,
     "TMGH": 83.8
    },
-   "slot": "morning",
-   "updatedAt": "2026-12-20T07:44:51Z",
+   "slot": "close",
+   "updatedAt": "2026-12-20T14:25:10Z",
    "usd": 54.09,
    "xau": 3653.9851
   }
@@ -1252,7 +1252,22 @@
     "AEDEGP.FOREX not received; kept 14.7284",
     "AED/EGP worked out from USD/EGP ÷ 3.6725"
    ]
+  },
+  {
+   "date": "2026-12-20",
+   "errors": [
+    "AEDEGP.FOREX: HTTP Error 404: Not Found"
+   ],
+   "ok": true,
+   "received": 6,
+   "requested": 7,
+   "slot": "close",
+   "ts": 1797776710698,
+   "warnings": [
+    "AEDEGP.FOREX not received; kept 14.7284",
+    "AED/EGP worked out from USD/EGP ÷ 3.6725"
+   ]
   }
  ],
- "updatedAt": "2026-12-20T07:44:51Z"
+ "updatedAt": "2026-12-20T14:25:10Z"
 }
