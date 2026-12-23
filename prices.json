@@ -540,7 +540,7 @@
    "xau": 3624.5928
   },
   "2026-12-23": {
-   "aed": 14.6467,
+   "aed": 14.663,
    "priceDates": {
     "COMI": "2026-12-23",
     "ETEL": "2026-12-23",
@@ -553,9 +553,9 @@
     "FWRY": 17.86,
     "TMGH": 84.34
    },
-   "slot": "morning",
-   "updatedAt": "2026-12-23T07:58:42Z",
-   "usd": 53.79,
+   "slot": "close",
+   "updatedAt": "2026-12-23T13:36:38Z",
+   "usd": 53.85,
    "xau": 3606.252
   }
  },
@@ -1399,7 +1399,22 @@
     "AEDEGP.FOREX not received; kept 14.6385",
     "AED/EGP worked out from USD/EGP ÷ 3.6725"
    ]
+  },
+  {
+   "date": "2026-12-23",
+   "errors": [
+    "AEDEGP.FOREX: HTTP Error 404: Not Found"
+   ],
+   "ok": true,
+   "received": 6,
+   "requested": 7,
+   "slot": "close",
+   "ts": 1798032998157,
+   "warnings": [
+    "AEDEGP.FOREX not received; kept 14.6467",
+    "AED/EGP worked out from USD/EGP ÷ 3.6725"
+   ]
   }
  ],
- "updatedAt": "2026-12-23T07:58:42Z"
+ "updatedAt": "2026-12-23T13:36:38Z"
 }
