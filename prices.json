@@ -671,24 +671,28 @@
    "updatedAt": "2026-12-29T14:40:34Z",
    "usd": 53.75,
    "xau": 3603.3053
+  },
+  "2026-12-30": {
+   "aed": 14.5214,
+   "priceDates": {
+    "COMI": "2026-12-30",
+    "ETEL": "2026-12-30",
+    "FWRY": "2026-12-30",
+    "TMGH": "2026-12-30"
+   },
+   "prices": {
+    "COMI": 128.0,
+    "ETEL": 144.02,
+    "FWRY": 17.87,
+    "TMGH": 85.51
+   },
+   "slot": "close",
+   "updatedAt": "2026-12-30T13:47:44Z",
+   "usd": 53.33,
+   "xau": 3541.5021
   }
  },
  "runs": [
-  {
-   "date": "2026-11-29",
-   "errors": [
-    "AEDEGP.FOREX: HTTP Error 404: Not Found"
-   ],
-   "ok": true,
-   "received": 6,
-   "requested": 7,
-   "slot": "morning",
-   "ts": 1795939937466,
-   "warnings": [
-    "AEDEGP.FOREX not received; kept 14.9135",
-    "AED/EGP worked out from USD/EGP ÷ 3.6725"
-   ]
-  },
   {
    "date": "2026-11-29",
    "errors": [
@@ -1573,7 +1577,22 @@
     "AEDEGP.FOREX not received; kept 14.6576",
     "AED/EGP worked out from USD/EGP ÷ 3.6725"
    ]
+  },
+  {
+   "date": "2026-12-30",
+   "errors": [
+    "AEDEGP.FOREX: HTTP Error 404: Not Found"
+   ],
+   "ok": true,
+   "received": 6,
+   "requested": 7,
+   "slot": "close",
+   "ts": 1798638464207,
+   "warnings": [
+    "AEDEGP.FOREX not received; kept 14.6358",
+    "AED/EGP worked out from USD/EGP ÷ 3.6725"
+   ]
   }
  ],
- "updatedAt": "2026-12-29T14:40:34Z"
+ "updatedAt": "2026-12-30T13:47:44Z"
 }
